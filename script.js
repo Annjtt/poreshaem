@@ -95,9 +95,9 @@ document.addEventListener('DOMContentLoaded', function() {
     const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
     
     if (scrollTop > 100) {
-      header.style.background = 'rgba(78, 103, 23, 0.98)';
+      header.style.background = 'transparent';
     } else {
-      header.style.background = 'rgba(78, 103, 23, 0.95)';
+      header.style.background = 'transparent';
     }
 
     // Скрытие/показ header при скролле
